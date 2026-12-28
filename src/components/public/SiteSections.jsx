@@ -138,14 +138,14 @@ export function LocationFooter({ settings }) {
         <ScrollReveal className={`${container} grid min-w-0 grid-cols-1 gap-10 lg:grid-cols-12`}>
           <div className="min-w-0 lg:col-span-7">
             <SectionHeading kicker="04 — YOUR LOCAL SPOT" title="SEE YOU IN BEKASI." description={settings.locationDescription} />
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-7 grid grid-cols-1 gap-3 sm:flex sm:flex-wrap">
               {isConfiguredLink(settings.mapsUrl)
-                ? <a href={settings.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">GET DIRECTIONS ↗</a>
-                : <span aria-disabled="true" className="btn-primary opacity-60">GET DIRECTIONS / BELUM DIATUR</span>}
-              {isConfiguredLink(settings.instagramUrl) && <a href={settings.instagramUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">INSTAGRAM ↗</a>}
+                ? <a href={settings.mapsUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full sm:w-auto">GET DIRECTIONS ↗</a>
+                : <span aria-disabled="true" className="btn-primary w-full opacity-60 sm:w-auto">GET DIRECTIONS / BELUM DIATUR</span>}
+              {isConfiguredLink(settings.instagramUrl) && <a href={settings.instagramUrl} target="_blank" rel="noopener noreferrer" className="btn-outline w-full sm:w-auto">INSTAGRAM ↗</a>}
               {settings.adminWhatsapp === '6280000000000'
-                ? <span aria-disabled="true" className="btn-outline text-[#57554F]">WHATSAPP / BELUM DIATUR</span>
-                : <a href={`https://wa.me/${settings.adminWhatsapp}`} target="_blank" rel="noopener noreferrer" className="btn-outline">WHATSAPP ↗</a>}
+                ? <span aria-disabled="true" className="btn-outline w-full text-[#57554F] sm:w-auto">WHATSAPP / BELUM DIATUR</span>
+                : <a href={`https://wa.me/${settings.adminWhatsapp}`} target="_blank" rel="noopener noreferrer" className="btn-outline w-full sm:w-auto">WHATSAPP ↗</a>}
             </div>
           </div>
           <div className="min-w-0 border-t border-dashed border-[#141414] pt-6 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">

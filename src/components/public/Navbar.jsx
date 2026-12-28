@@ -38,7 +38,7 @@ export default function Navbar({ brandName, cityTag, itemCount, onReserve }) {
             ))}
           </nav>
           <div className="flex shrink-0 items-center gap-1 sm:gap-2">
-            <button type="button" className="btn-primary !min-h-[44px] !gap-1 !px-1.5 !text-[9px] sm:!gap-2.5 sm:!px-3 sm:!text-[10px]" onClick={onReserve}>
+            <button type="button" className="btn-primary !min-h-[44px] !gap-1 !px-2 !text-[10px] sm:!gap-2.5 sm:!px-3" onClick={onReserve}>
               <span>RESERVASI</span>
               {itemCount > 0 && <span className="tabular-nums">[{itemCount}]</span>}
               <span aria-hidden="true">↗</span>

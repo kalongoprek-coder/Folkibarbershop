@@ -73,7 +73,7 @@ export function RecordRows({ rows, title, summary, onEdit, onDelete, onCreate, d
     <div className="mt-6 min-w-0">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
         <h3 className="font-display text-lg">{title}</h3>
-        <button type="button" onClick={onCreate} className="btn-outline min-h-[44px]"><Plus size={15} strokeWidth={1.5} /> BARU</button>
+        <button type="button" onClick={onCreate} className="btn-outline ml-auto min-h-[44px]"><Plus size={15} strokeWidth={1.5} /> BARU</button>
       </div>
       <table className="hidden w-full table-fixed border-collapse text-left md:table">
         <thead className="border-y border-dashed border-[#141414] font-mono text-[10px] tracking-[0.08em]">
@@ -100,7 +100,7 @@ export function RecordRows({ rows, title, summary, onEdit, onDelete, onCreate, d
           <article key={row.id} className="min-w-0 border-b border-dashed border-[#141414] py-4">
             <h4 className="break-words font-display text-base">{row.label}</h4>
             <div className="mt-2 break-words text-sm leading-6 text-[#57554F]">{summary(row)}</div>
-            <div className="mt-3 flex flex-wrap gap-2">
+            <div className="mt-3 flex flex-wrap justify-end gap-2">
               <button type="button" onClick={() => onEdit(row)} className="btn-outline min-h-[44px]"><Pencil size={14} strokeWidth={1.5} /> EDIT</button>
               <button type="button" onClick={() => onDelete(row)} className="btn-outline min-h-[44px]"><Trash2 size={14} strokeWidth={1.5} /> {deleteLabel}</button>
             </div>

@@ -73,7 +73,7 @@ export default function HaircutSlideshow({ images }) {
           <span className="ml-2">{slide.altText}</span>
         </p>
         {images.length > 1 && (
-          <div className="flex shrink-0 items-center gap-2">
+          <div className="ml-auto flex shrink-0 items-center gap-2">
             <div className="flex items-center gap-1" aria-hidden="true">
               {images.map((item, index) => (
                 <span key={item.id} className={`h-[2px] w-5 ${index === slideIndex ? 'bg-[#D2F832]' : 'bg-[#EFECE5]/60'}`} />

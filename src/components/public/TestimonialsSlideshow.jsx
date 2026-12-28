@@ -69,7 +69,7 @@ export default function TestimonialsSlideshow({ testimonials }) {
           <p className="font-mono text-[10px] tracking-[0.08em] text-[#B8B5AD]" aria-live={isAutoPlaying ? 'off' : 'polite'}>
             {String(slideIndex + 1).padStart(2, '0')} / {String(testimonials.length).padStart(2, '0')}
           </p>
-          <div className="flex shrink-0 items-center gap-2">
+          <div className="ml-auto flex shrink-0 items-center gap-2">
             <div className="flex items-center gap-1" aria-hidden="true">
               {testimonials.map((item, index) => (
                 <span key={item.id} className={`h-[2px] w-5 ${index === slideIndex ? 'bg-[#D2F832]' : 'bg-[#EFECE5]/60'}`} />

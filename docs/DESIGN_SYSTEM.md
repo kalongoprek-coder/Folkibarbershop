@@ -26,14 +26,14 @@ Validate at 360, 375, 414, 768, 1024, 1280, and 1440px.
 |---|---|---|
 | Global | `overflow-x: clip`; children that can shrink use `min-w-0`; controls have at least 44px touch height | Container max 1400px, disciplined stacking contexts |
 | Navbar | One-line brand, compact booking CTA, menu drawer below `lg` | One-line logo, anchor navigation, booking CTA |
-| Hero slideshow | Compact headline and CTA over a darkened photo; supporting copy sits in a separate strip below; controls wrap without overlap and stay at least 44px | Full-bleed photo with concise editorial copy and discreet slide controls |
+| Hero slideshow | 16:9 photo with compact, right-aligned slideshow controls in a bar below it; supporting copy strip follows, then headline and CTA in a separate panel; touch targets stay at least 44px high | Full-width 16:9 photo with controls attached below; supporting strip and headline/CTA panel follow |
 | B&W haircut gallery | Auto-advancing single-image carousel; pause/navigation controls stay at least 44px and respect reduced motion | Single-image carousel with discreet pause/navigation controls |
 | Motion gallery | Two columns | Four columns from `md` |
 | Services | Name, description, includes, price and action stacked | 4/5/3-column row from `md` |
 | Testimonials | One review per slide; 44px pause/previous/next controls and dashed dividers | One review per slide with discreet controls and a slide count |
-| Location | Single column and wrapping links | 12-column split; action links wrap safely |
+| Location | Single column; action links stack at full width | 12-column split; action links wrap safely |
 | Order drawer | Bottom/full sheet, max `92dvh`; fixed header/footer, scrollable body, safe-area footer | Right slide-over, max width 460px |
-| Admin lists | Vertical dashed rows; horizontally scrolling tab bar | Semantic tables from `md` |
+| Admin lists | Vertical dashed rows; right-aligned actions; horizontally scrolling tab bar | Semantic tables from `md`, right-aligned actions |
 
 ## Interaction and layering
 - `--nav-height: 68px`, 76px from `md`; all section anchors use matching scroll margin.
