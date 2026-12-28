@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860">
+  <rect width="640" height="860" fill="#34332f"/>
+  <path d="M105 860V420c0-185 85-300 215-300s215 115 215 300v440z" fill="#57554f"/>
+  <path d="M160 430c24-155 76-230 160-230s136 75 160 230" fill="none" stroke="#efece5" stroke-width="8" stroke-dasharray="12 12"/>
+  <text x="30" y="805" fill="#efece5" font-family="monospace" font-size="18" letter-spacing="3">PLACEHOLDER / CUT</text>
+</svg>

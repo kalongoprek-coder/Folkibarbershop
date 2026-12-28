@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="860" viewBox="0 0 640 860">
+  <rect width="640" height="860" fill="#57554f"/>
+  <path d="M0 670 640 360v500H0z" fill="#34332f"/>
+  <path d="M102 700V365c0-150 85-240 218-240s218 90 218 240v335z" fill="#181818"/>
+  <path d="M155 370c32-115 79-175 165-175s133 60 165 175" fill="none" stroke="#d2f832" stroke-width="8"/>
+  <text x="30" y="805" fill="#efece5" font-family="monospace" font-size="18" letter-spacing="3">PLACEHOLDER / MOTION</text>
+</svg>
